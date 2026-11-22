@@ -2747,6 +2747,20 @@ blr
 
 
 ; ------------------------------------------------------------------------------------------
+; MainScreen3D docks the bonus stamina wheel at a fixed X of -490. Both dock positions (one per
+; Y position, globals at 0x10541D40 and 0x10541D48) get that X from the same constant when the
+; game starts, and only the bonus stamina code reads them. Load the matching HUD position
+; instead: Edge HUD keeps the native 150 unit distance from the left edge, Centered HUD scales
+; the position towards the centre. Everything else (16:9 or HUD fixes off) keeps -490.
+
+const_BonusStaminaDockX:
+.float ((($width/$height) > ($gameWidth/$gameHeight)) * (($ultrawideHUDMode == 1) + ($ultrawideHUDMode == 2))) * ((($ultrawideHUDMode == 1)*($gameWidth/2)-490.0)*(($gameWidth/$gameHeight)/($width/$height))-($ultrawideHUDMode == 1)*($gameWidth/2)) + (1 - ((($width/$height) > ($gameWidth/$gameHeight)) * (($ultrawideHUDMode == 1) + ($ultrawideHUDMode == 2)))) * -490.0
+
+0x02FB667C = lis r9, const_BonusStaminaDockX@ha ; r9 is only used by the next load
+0x02FB668C = lfs f9, const_BonusStaminaDockX@l(r9) ; originally loads -490.0 from 0x10241508
+
+
+; ------------------------------------------------------------------------------------------
 ; Specific code required for switching the positions of the minimap and the AppMap
 
 const_0:
