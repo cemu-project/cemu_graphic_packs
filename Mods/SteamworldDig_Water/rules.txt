@@ -1,6 +1,0 @@
-[Definition]
-titleIds = 000500001018f100
-name = SteamworldDig_Water
-path = "SteamWorld Dig/SteamworldDig_Water"
-description = Infinite Water for Steam Jump/Dash and Steam Drill (No depletion or zeroing)
-version = 6
