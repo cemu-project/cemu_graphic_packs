@@ -1,9 +1,0 @@
-[SteamworldDig_Light]
-moduleMatches = 0x1d8fb6b8
-
-; 1. Disable continuous light depletion: stfs f11, 0x16c(r30)
-0x02111d60 = nop
-
-; 2. Disable light zeroing on depletion: stfs f30, 0x16c(r30)
-0x02111d6c = nop
-
