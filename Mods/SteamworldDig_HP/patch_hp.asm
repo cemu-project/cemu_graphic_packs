@@ -9,6 +9,9 @@ stw r0, 0x08(r1)
 lwz r0, 0x168(r28)
 cmpwi cr1, r0, 0
 bne cr1, skip_1
+lwz r0, 0x16C(r28)
+cmpwi cr1, r0, 0
+bne cr1, skip_1
 stfs f31, 0x164(r28)
 skip_1:
 lwz r0, 0x08(r1)
@@ -21,6 +24,9 @@ stw r0, 0x08(r1)
 lwz r0, 0x168(r28)
 cmpwi cr1, r0, 0
 bne cr1, skip_2
+lwz r0, 0x16C(r28)
+cmpwi cr1, r0, 0
+bne cr1, skip_2
 stfs f31, 0x164(r28)
 skip_2:
 lwz r0, 0x08(r1)
@@ -31,6 +37,9 @@ hp_cave_3:
 stwu r1, -0x10(r1)
 stw r0, 0x08(r1)
 lwz r0, 0x168(r28)
+cmpwi cr1, r0, 0
+bne cr1, skip_3
+lwz r0, 0x16C(r28)
 cmpwi cr1, r0, 0
 bne cr1, skip_3
 stfs f13, 0x164(r28)
