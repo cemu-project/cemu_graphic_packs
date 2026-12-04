@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 000500001018f100
+name = SteamworldDig_Light
+path = "SteamWorld Dig/SteamworldDig_Light"
+description = Infinite Light in underground mines (No depletion or zeroing)
+version = 6

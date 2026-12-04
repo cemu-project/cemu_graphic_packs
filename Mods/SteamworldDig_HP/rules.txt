@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 000500001018f100
+name = SteamworldDig_HP
+path = "SteamWorld Dig/SteamworldDig_HP"
+description = Player God Mode (Enemies still take damage)
+version = 6
