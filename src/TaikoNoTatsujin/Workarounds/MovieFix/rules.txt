@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 00050000101D3000
+name = Movie Fix (H.264 Freeze Fix)
+path = "Taiko no Tatsujin/Workarounds/Movie Fix"
+description = Fixes H.264 movie playback freeze on Cemu caused by H264DECGetImageSize failing on 1280x720 High Profile streams (JP v16).
+version = 7

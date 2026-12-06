@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 00050000101D3000
+name = Unlock All Animals (Friends)
+path = "Taiko no Tatsujin/Cheats/Unlock All Animals (Friends)"
+description = Treats all animals (friends) in Tomodachi Daisakusen as unlocked with max friendship (100) without modifying your save file. Supports JP v16 (Update 1.1).|Made by gaemu.
+version = 7

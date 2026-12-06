@@ -1,0 +1,98 @@
+[Definition]
+titleIds = 00050000101D3000
+name = FPS (60/120/144/240)
+path = "Taiko no Tatsujin/Mods/FPS"
+description = Unlocks and paces framerate (60/120/144/240 FPS) with real-time rhythm timing, native Lumen UI speed sync, full-rate 3D Don-chan animation, auto-play drumroll scaling, and result transition timing. Supports JP v16 (Update 1.1).|Made by gaemu.
+version = 7
+
+[Default]
+$fps = 240
+$frameMs = 4.1666667
+$frameSec = 0.004166667
+$frameTicks = 258984
+$fpsScale = 4.0
+$autoRenda4 = 16
+$autoRenda2 = 8
+$endWait22 = 88
+$endWait90 = 360
+$endWait240 = 960
+$endWait360 = 1440
+$endWait480 = 1920
+$lumenMode = 1
+
+[Preset]
+category = Framerate
+name = 240 FPS
+$fps = 240
+$frameMs = 4.1666667
+$frameSec = 0.004166667
+$frameTicks = 258984
+$fpsScale = 4.0
+$autoRenda4 = 16
+$autoRenda2 = 8
+$endWait22 = 88
+$endWait90 = 360
+$endWait240 = 960
+$endWait360 = 1440
+$endWait480 = 1920
+
+[Preset]
+category = Framerate
+name = 144 FPS
+$fps = 144
+$frameMs = 6.9444444
+$frameSec = 0.006944444
+$frameTicks = 431641
+$fpsScale = 2.4
+$autoRenda4 = 10
+$autoRenda2 = 5
+$endWait22 = 53
+$endWait90 = 216
+$endWait240 = 576
+$endWait360 = 864
+$endWait480 = 1152
+
+[Preset]
+category = Framerate
+name = 120 FPS
+$fps = 120
+$frameMs = 8.3333333
+$frameSec = 0.008333333
+$frameTicks = 517969
+$fpsScale = 2.0
+$autoRenda4 = 8
+$autoRenda2 = 4
+$endWait22 = 44
+$endWait90 = 180
+$endWait240 = 480
+$endWait360 = 720
+$endWait480 = 960
+
+[Preset]
+category = Framerate
+name = 60 FPS (Default)
+$fps = 60
+$frameMs = 16.68335
+$frameSec = 0.016666668
+$frameTicks = 1035938
+$fpsScale = 1.0
+$autoRenda4 = 4
+$autoRenda2 = 2
+$endWait22 = 22
+$endWait90 = 90
+$endWait240 = 240
+$endWait360 = 360
+$endWait480 = 480
+
+[Preset]
+category = UI / Lumen Speed
+name = Normal Speed (Recommended)
+$lumenMode = 1
+
+[Preset]
+category = UI / Lumen Speed
+name = Unlocked (Raw Speed - Debug)
+$lumenMode = 0
+
+[Control]
+vsyncFrequency = $fps
