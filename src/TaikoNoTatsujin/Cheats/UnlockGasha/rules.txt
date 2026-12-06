@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 00050000101D3000
+name = Unlock All Gasha & Extras
+path = "Taiko no Tatsujin/Cheats/Unlock All Gasha & Extras"
+description = Unlocks all Gasha & extra rewards (songs, costumes, sounds, stamps, frames) without modifying your save file. Supports JP v16 (Update 1.1).|Made by gaemu.
+version = 7
