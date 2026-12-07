@@ -2,7 +2,7 @@
 titleIds = 00050000101A3500,00050000101A3600,0005000010199000,00050002101e2b00
 name = Resolution
 path = "Mario Tennis: Ultra Smash/Graphics/Resolution"
-description = Changes the resolution of the game. Made by M&&M.
+description = Changes the game's rendering resolution while preserving the original background. Based on the original resolution pack by M&M.
 version = 4
 
 [Preset]
@@ -91,8 +91,17 @@ $gameHeight = 720
 [TextureRedefine]
 width = 1280
 height = 720
-formatsExcluded = 0x431 # Format 0x41a fixes main menu backgrounds but breaks in-game graphics
+formatsExcluded = 0x431,0x41a
 tileModesExcluded = 0x001
+overwriteWidth = ($width/$gameWidth) * 1280
+overwriteHeight = ($height/$gameHeight) * 720
+
+[TextureRedefine]
+width = 1280
+height = 720
+formats = 0x41a
+tileModesExcluded = 0x001
+inMEM1 = 1
 overwriteWidth = ($width/$gameWidth) * 1280
 overwriteHeight = ($height/$gameHeight) * 720
 
@@ -469,3 +478,13 @@ width = 416
 height = 240
 overwriteWidth = ($width/$gameWidth) * 416
 overwriteHeight = ($height/$gameHeight) * 240
+
+
+// Match introduction post-processing fix
+[TextureRedefine]
+width = 200
+height = 180
+formats = 0x816
+tileModes = 0x004
+overwriteWidth = ($width/$gameWidth) * 200
+overwriteHeight = ($height/$gameHeight) * 180
