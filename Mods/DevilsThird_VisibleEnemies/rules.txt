@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 0005000010177600,0005000010177700,0005000010138f00
+name = Visible Enemies
+path = "Devil's Third/Mods/Visible Enemies"
+description = Keeps all optical camouflage enemies and the Mission 9 boss (Ludmilla) fully visible with their normal textures, hair, and weapons (visuals only; preserves vanilla AI and gameplay). Made by speak-critic-avenue.
+version = 4
