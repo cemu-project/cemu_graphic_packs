@@ -1,0 +1,80 @@
+[Definition]
+titleIds = 0005000010177600,0005000010177700,0005000010138f00
+name = Post-Process & Game Over Decals
+path = "Devil's Third/Mods/Post-Process & Game Over Decals"
+description = Individually toggle Game Over BloodStamp decals and other full-screen post-process effects (low-health blood vignette, flash, spiritual mode, noise fader, cinematic vignette). Made by speak-critic-avenue.
+version = 6
+
+[Default]
+$removeBloodStamp = 1
+$removeDamageVignette = 0
+$removeFlash = 0
+$removeSpirit = 0
+$removeNoiseFader = 0
+$removeCinematicVignette = 0
+
+[Preset]
+name = Removed
+category = Game Over Blood Decals
+default = 1
+$removeBloodStamp = 1
+
+[Preset]
+name = Enabled (Vanilla)
+category = Game Over Blood Decals
+$removeBloodStamp = 0
+
+[Preset]
+name = Enabled (Vanilla)
+category = Low-Health Blood Vignette
+default = 1
+$removeDamageVignette = 0
+
+[Preset]
+name = Removed
+category = Low-Health Blood Vignette
+$removeDamageVignette = 1
+
+[Preset]
+name = Enabled (Vanilla)
+category = Screen Flash
+default = 1
+$removeFlash = 0
+
+[Preset]
+name = Removed
+category = Screen Flash
+$removeFlash = 1
+
+[Preset]
+name = Enabled (Vanilla)
+category = Spiritual Mode Overlay
+default = 1
+$removeSpirit = 0
+
+[Preset]
+name = Removed
+category = Spiritual Mode Overlay
+$removeSpirit = 1
+
+[Preset]
+name = Enabled (Vanilla)
+category = Noise Fader (TV Static)
+default = 1
+$removeNoiseFader = 0
+
+[Preset]
+name = Removed
+category = Noise Fader (TV Static)
+$removeNoiseFader = 1
+
+[Preset]
+name = Enabled (Vanilla)
+category = Cinematic Vignette
+default = 1
+$removeCinematicVignette = 0
+
+[Preset]
+name = Removed
+category = Cinematic Vignette
+$removeCinematicVignette = 1
