@@ -1,0 +1,6 @@
+[Definition]
+titleIds = 0005000010143500,0005000010143600,0005000010143400,0005000010143599
+name = Pro Controller menus with the GamePad
+path = "The Legend of Zelda: The Wind Waker HD/Mods/Pro Controller menus on GamePad"
+description = Pro Controller menus on the TV while using the Wii U GamePad (gyro aiming kept). Select Pro Controller in the game options.|Touch input is disabled during gameplay.
+version = 7
